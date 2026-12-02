@@ -62,4 +62,5 @@ Como utilizamos muchas veces la parte final del codigo, la del return . Creamos 
         }
     }
 ````
-En el de github lo tendremos que actualizar para que se aproveche de este cambio 9:56
+En el de github lo tendremos que actualizar para que se aproveche de este cambio. Tambien tendremos que tener cuidado con .build, ya que si queremos
+podemos llamar a la dato buildeado o buildearlo de manera local en la funcion que corresponda.
