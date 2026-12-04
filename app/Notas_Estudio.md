@@ -23,4 +23,4 @@ Pero el de facebooks se hace un poco diferente, lo explicaremos despues. Crearem
 los otros dos que seran horizontales. Vamos creando y jugando con linearsLayout para ir colocando los elementos. 
 Hay que fijarse que en los floatingButtons, la imagen va en la propiedad src.
 
-Ahora vamos ha modificar la programacion del boton de facebook 
+Ahora vamos ha modificar la programacion del boton de facebook 21:40
