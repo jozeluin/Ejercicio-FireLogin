@@ -185,7 +185,7 @@ class LoginViewModel @Inject constructor(private val authService: AuthService) :
 //                navigateToDetail()
 //            }
 //        }
-//    }
+//    }Con lo de abajo ya no lo necesitamos
 
     fun onOathLoginSelected(
         oath: OathLogin,
